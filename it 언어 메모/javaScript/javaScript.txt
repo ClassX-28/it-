@@ -1,0 +1,52 @@
+그냥 엔터 말고 쉬프트 엔터 누르면 한칸 아래로감
+
+
+변수 = 언제든지 바뀔수 잇는거 (변수쓸때는 앞에 가급적 var 쓸것) ex) var name = 김형건
+ex) neme = 김형건
+"안녕하세요 제이름은 "+neme+"입니다."
+
+
+자바스크립트 문자열 = string (스트링)
+
+alert (얼럿) = 페이지 처음 켰을때 경고 
+ex) alert('Hello world');   -> 홈페이지 키면 Hello world 라는 경고창 뜸
+
+document.writeln (와이트)= 웹페이지 가로안에 있는 글씨 출력, 계산기 대용 가능 
+ex) document.writeln(1+1); 
+
+length (렝스) = 콘솔창에 입력시 글자수 확인가능
+ex) alert('Hello world'.length)   or  'Hello world'.length
+
+indexof (인덱스오브) = 콘솔창에 입력시 찾는 글자가 몇개인지 확인가능
+ex) 'Hello world'.indexof('o')
+
+document (다큐멘트)= 이문서    query (쿼리) = 질의하다 Selector(셀럭터) = css
+ex document.querySelector('body')
+
+===  = 비교연산자
+
+if = 만약에   else (엘스)=
+
+array(어레이) = 배열  Loop (루프) = 반복문
+
+while (와일) = 반복 기본 문법
+ex) document.write('<li>1</li>');
+    var i = 0;
+    while(i < 3){
+    document.write('<li>2</li>');
+    document.write('<li>3</li>');
+        i = i + 1;s
+    }
+ex 2) <script>
+        var coworkers = ['egoing', 'leezche', 'duru', 'taeho','graphittie'];
+    </script>
+    <h2>Co workers</h2>
+    <ul>
+        <script>
+            var i = 0;
+            while (i < coworkers.length) {
+                document.write('<li>'+coworkers[i]+'</li>');
+                i = i + 1;
+            }
+        </script>
+    </ul>

@@ -1,0 +1,64 @@
+
+1. hidden; = 캐러셀 안의 이미지/요소가 박스 밖으로 튀어나오는 부분을 잘라냄
+2. cover; = 이미지 비율을 유지하면서 박스를 꽉 채우되, 넘치는 부분은 잘라냄
+
+grid (그리드) =  해보면 앎
+ex) border : 5px solid pink;
+     display:grid; 
+     grid-template-columns:150px 1fr;
+
+mediaquery(미디어 쿼리)
+@media = 화면
+ex)        screen width > 800px                                         screen width < 800px
+	 @media(max-width:800px) {                               @media(min-width:800px) {
+		div{                                                                 div{
+		display:none;} }                                             display:none;} }
+
+id선택자가 제일 강하고 class가 2번째로 강하고 태그 선택자는 조밥
+
+
+div (디브) , span (스팬)= 디자인을 목적으로 쓰는 어떤 의미도 존재하지 않고 무색 무취 태그
+<div>NAVIGATION</div> 
+div = block lever element = 전체화면 차지(줄바꿈됨) 
+span =inline element = 자신이 쓰는칸만 차지(줄이 바뀌지 않고 이어짐)
+
+CSS 주석 다는법 /*
+		*/
+
+
+a = 모든 a 태그에 대해서
+ex) a{color:red;}    ----> color = Property (프로퍼티) = 속성, red = Value (벨류) =값
+
+decoration (데코레이션)=꾸밈    none = 장식이 없다 (밑줄이 없다)   underline (언더라인= 밑줄 추가)
+
+ex) text-decoration : none;        text-decoration : underline;
+
+font size = 폰트 사이즈
+ex) font-size: 40px;
+
+alian (얼라인) = 정렬     center (센터) = 가운데 정렬
+ex) text-align:center;
+
+Class = 이거는 띄워쓰기로 구분함 스타일은 .으로 구분 (중대)
+ex)  원래 <a href="HTML.html" target="_blank" class="saw">마키세 크리스</a> class는 saw로 지정해놧음 지금 스타일 .saw{ color : gray; }상태
+ <a href="Okabe.jpg" target="_blank" title="린타로 오카베" class="saw active">호오인 쿄우마</a> 스타일은 #active{ color : red; }
+
+id = class 보다 권한이 높음 (대대) 중복불가 (주민등록등과 비슷함)
+
+----------------------------------------------------------------------------------------------------------
+
+border (보더)= 테두리   width (위스)= 폭  border-style = 테두리가 단선인지 점선인지 등등
+
+bottom (바텀)= 아래 right (라이트) = 세로
+----------------------------------------------------------------------------------------------------------
+
+block (블럭)= 화면 전체를 쓰는 태그   inline = 자기 자신의 부피 만큼 쓰는 태그
+
+display (디스플레이) 
+
+ex) display : inline;      display : block;       display : none; -> 이건 숨김 표시인듯
+
+padding (패딩) = 테두리 안에 여백
+ex) padding:20px;
+
+margin (마진)= 테두리 밖에 여백

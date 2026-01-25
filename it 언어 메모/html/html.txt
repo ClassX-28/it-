@@ -1,0 +1,48 @@
+<!doctype html> = 시작할때 그냥 아거 박고 시작
+<meta charset="utf-8"> = 시작할때 그냥 아거 박고 시작
+
+html = html
+ex)<html></html>
+순서<html><head></head><body></body></html>
+
+head = body를 설명하는 태그
+ex) <head></head>
+
+body = 본문를 설명하는 태그
+ex) <body></body>
+strong(스트롱) = 글씨 굵게
+ex) <strong>ㅎㅇ</strong>
+
+u = 밑줄
+ex) <u>ㅎㅇ</u>
+
+h1 = 글씨크기
+ex) <h1>ㅎㅇ</h1> <h2>ㅎㅇ</h2> <h3>ㅎㅇ</h3>....
+
+br = 줄바꿈
+ex) <br>ㅎㅇ <br><br>ㅎㅇ
+
+p = 이것도 줄 바꿈 (줄바꿈은 br 보다 더 많이 씀 어디까지가 단락인지 구분가능)
+ex) <p>ㅎㅇ</p>
+
+img src = 사진 이미지 넣기(같은 폴더안에) width (위스)= 크기
+ex) <img src="makise.jpg" width="450">
+
+ul = 코딩할때 텝키 누르는거 마냥 살짝뒤로 가짐 li = ul 쓸때 필수
+ex)  <ul><li>ㅎㅇ</li><li>ㅎㅇ2</li></ul>
+
+oi = 앞에 숫자 들어감 li 필수
+ex) <oi><li>ㅎㅇ</li><li>ㅎㅇ2</li></oi>
+
+title = 사이트 페이지 이름
+ex) <title>사이트 홈페이지 제목</title>
+
+a href = 링크걸기
+ex)<a href="주소">ㅎㅇ</a>
+사진도 주소 넣기 가능 ex)<a href="주소"><img src="이미지"></a>
+
+blank (블랭크) = 새창으로 띄우기
+ex ) <a href="주소" target="_blank">ㅎㅇ</a>
+
+font (폰트) = 글씨 색깔입히기
+ex) <font color="red">ㅎㅇ</font>

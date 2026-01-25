@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript</title>
+    <link rel="stylesheet" href="/css/style2.css">
+</head>
+
+
+<body>
+    <h1><a href="html3.html" target="_blank">WEB</a></h1>
+
+    <input type="button" value="night" onclick="
+    var target=document.querySelector('body');
+    if(this.value === 'night'){
+        target.style.backgroundColor = 'black';
+        target.style.color = 'white';
+        this.value = 'day';    
+    }else {
+        target.style.backgroundColor = 'white';
+        target.style.color = 'black';
+        this.value = 'night';    
+    }
+        ">
+    <ol>
+        <li>기술소개</li>
+        <li>기본문법</li>
+        <li>하이퍼텍스트와 속성</li>
+        <li>리스트와 태그의 중첩</li>
+    </ol>
+    <ul>
+        <li>김형건</li>
+        <li>김찬중</li>
+        <li>박태원</li>
+        <li>원순철</li>
+    </ul>
+
+    <li>
+        <h2><a href="https://namu.wiki/w/%EB%A7%88%ED%82%A4%EC%84%B8%20%ED%81%AC%EB%A6%AC%EC%8A%A4" target="_blank"
+                title="애니 캐릭터">마키세 크리스</a></h2>
+    </li>
+    <input type="button" value="night" onclick="
+    var target=document.querySelector('body');
+    if(this.value === 'night'){
+        target.style.backgroundColor = 'black';
+        target.style.color = 'white';
+        this.value = 'day';    
+
+        var alist = document.querySelectorAll('a');
+        var i = 0;
+        while (i< alist.length) {
+        alist[i].style.color = 'powerblue';
+        i = i + 1;
+}
+    }else {
+        target.style.backgroundColor = 'white';
+        target.style.color = 'black';
+        this.value = 'night'; 
+                var alist = document.querySelectorAll('a');
+        var i = 0;
+        while (i< alist.length) {
+        alist[i].style.color = 'powerblue';
+        i = i + 1;
+        }
+        
+    }
+        ">
+
+</body>
+
+</html>
